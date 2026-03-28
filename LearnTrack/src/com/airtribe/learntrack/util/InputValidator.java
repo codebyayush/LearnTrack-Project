@@ -33,7 +33,7 @@ public class InputValidator {
         }
         return email.matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$");
     }
-    
+
     /**
      * Validates if a string is a valid batch name (non-empty).
      * 
@@ -99,5 +99,9 @@ public class InputValidator {
         } catch (NumberFormatException e) {
             throw new InvalidInputException("Invalid input: '" + input + "' is not a valid integer");
         }
+    }
+
+     public static boolean isValidDuration(int duration) {
+        return duration > 0;
     }
 }
